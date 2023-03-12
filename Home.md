@@ -11,8 +11,8 @@ AppSec_Concept_URLs_for_Interview_Preparation wiki!
 |Code Signing               | https://codesigningstore.com/how-code-signing-certificate-works|                 |
 |Same Site                  | https://web.dev/samesite-cookies-explained/|                 |
 |Cross Site                 | https://jub0bs.com/posts/2021-01-29-great-samesite-confusion/         |                 |
-|                           |          |                 |
-|                           |          |                 |
-|                           |          |                 |
+|CSRF mitigation            |https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html ,https://security.stackexchange.com/questions/90023/get-and-post-request-vulnerable-to-csrf-attack|Note: GET and POST method does not send pre-flight request. PUT & DELETE send. In some case POST also sends pre-flight when HTTP customs header is set or requests are JSON/XML.         |
+|Oauth                      |https://connect2id.com/learn/oauth-2 , https://dropbox.tech/developers/pkce--what-and-why,           |                 |
+|Oauth Server to Server     |https://[www.oautth.com/oauth2-servers/](http://www.oautth.com/oauth2-servers/) access-tokens/client-credentials/          |                 |
 |                           |          |                 |
 |                           |          |                 |
