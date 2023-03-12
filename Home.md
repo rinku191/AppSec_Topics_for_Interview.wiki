@@ -1,4 +1,4 @@
-AppSec_Concept_URLs_for_Interview_Preparation wiki!
+AppSec_Topics_URLs_for_Interview wiki!
 
 |**Topic**                  | **URLs** | **Note**        |
 | --------------------------|----------|-----------------|
