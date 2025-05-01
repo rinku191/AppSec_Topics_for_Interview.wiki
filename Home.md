@@ -35,6 +35,7 @@ AppSec_Topics_URLs_for_Interview wiki!
 |Android vul list | https://github.com/muellerberndt/android_app_security_checklist | |
 | Biometric Auth | https://proandroiddev.com/biometric-authentication-with-backend-verification-6feaa0188963 | |
 |Regular expression | https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions  , https://www.regextester.com/ |(**.*** vs  **.*?**) Suppose I take a string like? "can cats eat plants?" Using the greedy c.*s will match the entire string since it starts with c and ends with s, being a greedy operator it continues to match until the final occurrence of s is found, i.e."can cats eat plants". Whereas using the lazy c.*?s will only match until the first occurrence of s is found, i.e. string "can cats". | |
+| SAML Concept | https://github.com/rinku191/AppSec_Topics_for_Interview/wiki/SAML-Concept-and-Security ||
 | Design review some key points | https://github.com/rinku191/AppSec_Concept_URLs_for_Interview_Preparation/wiki/Design-review-some-key-points |  |
 
 
