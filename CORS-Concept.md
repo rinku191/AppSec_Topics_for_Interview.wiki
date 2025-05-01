@@ -243,7 +243,8 @@ fetch('https://api.example.com/data', {
 
 * * *
 
-## ![cd696819d11f3ae66d5987d3cb054d01.png](file:///C:/Users/rinku/.config/joplin-desktop/resources/9632a18976b341b2bcedffcb01b10d56.png)
+![CORS_Preflight_Table](https://github.com/user-attachments/assets/1effb8b4-8ae3-42f5-9211-dd6b37b85f04)
+
 
 ## 10. Key Notes
 
