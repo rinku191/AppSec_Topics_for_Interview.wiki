@@ -2,6 +2,7 @@ AppSec_Topics_URLs_for_Interview wiki!
 
 |**Topic**                  | **URLs** | **Note**        |
 | --------------------------|----------|-----------------|
+|CORS Concept  | https://github.com/rinku191/AppSec_Topics_for_Interview/wiki/CORS-Concept |
 | HTTP Security Headers     |  https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP, https://www.searchenginejournal.com/http-security-headers/#415404/close , https://www.keycdn.com/support/what-is-mime-sniffing|     
 | Same Origin Policy        | https://web.dev/same-origin-policy/ ,https://en.wikipedia.org/wiki/Same-origin_policy|                 | Same site vs same origin  |https://web.dev/same-site-same-origin/| 
 | Cookie                    |https://www.javatpoint.com/http-cookies , https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies| A cookie has been set without the “samesite” attribute treat as cross site cookie communication.|
